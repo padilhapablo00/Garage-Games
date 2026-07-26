@@ -1,0 +1,1133 @@
+===================================================== 
+Coleta iniciada em 19/07/2026 17:15:51,47 
+[17:15:51] KaBuM: 18 termo(s). Ja coletados hoje: 0.
+[17:15:51] [1/18] busca: 'placa de video' -> [placa de video] (ate 40)
+[17:15:59]     55 produto(s) novo(s)
+[17:16:01] [2/18] busca: 'processador' -> [processador] (ate 30)
+[17:16:07]     45 produto(s) novo(s)
+[17:16:09] [3/18] busca: 'placa mae' -> [placa mae] (ate 30)
+[17:16:19]     45 produto(s) novo(s)
+[17:16:21] [4/18] busca: 'memoria ram' -> [memoria ram] (ate 30)
+[17:16:34]     45 produto(s) novo(s)
+[17:16:36] [5/18] busca: 'ssd nvme' -> [armazenamento] (ate 30)
+[17:16:43]     45 produto(s) novo(s)
+[17:16:45] [6/18] busca: 'hd externo' -> [armazenamento] (ate 15)
+[17:16:52]     30 produto(s) novo(s)
+[17:16:54] [7/18] busca: 'fonte' -> [fonte] (ate 25)
+[17:17:01]     40 produto(s) novo(s)
+[17:17:03] [8/18] busca: 'gabinete' -> [gabinete] (ate 25)
+[17:17:10]     40 produto(s) novo(s)
+[17:17:12] [9/18] busca: 'water cooler' -> [cooler] (ate 20)
+[17:17:21]     35 produto(s) novo(s)
+[17:17:23] [10/18] busca: 'monitor' -> [monitor] (ate 40)
+[17:17:37]     55 produto(s) novo(s)
+[17:17:39] [11/18] busca: 'teclado' -> [teclado] (ate 30)
+[17:17:46]     45 produto(s) novo(s)
+[17:17:48] [12/18] busca: 'mouse' -> [mouse] (ate 30)
+[17:17:55]     45 produto(s) novo(s)
+[17:17:57] [13/18] busca: 'mousepad' -> [mousepad] (ate 20)
+[17:18:04]     35 produto(s) novo(s)
+[17:18:06] [14/18] busca: 'headset' -> [fones e headset] (ate 25)
+[17:18:13]     40 produto(s) novo(s)
+[17:18:15] [15/18] busca: 'fone de ouvido' -> [fones e headset] (ate 25)
+[17:18:22]     40 produto(s) novo(s)
+[17:18:24] [16/18] busca: 'cadeiras gamer' -> [cadeiras gamer] (ate 30)
+[17:18:31]     45 produto(s) novo(s)
+[17:18:33] [17/18] busca: 'celular e smartphone' -> [celular e smartphone] (ate 40)
+[17:18:42]     55 produto(s) novo(s)
+[17:18:44] [18/18] busca: 'computadores' -> [computadores] (ate 40)
+[17:18:56]     55 produto(s) novo(s)
+[17:18:57] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (795 linha(s))
+[17:19:00] Google Sheets: aba 'historico' reescrita (795 linha(s)).
+[17:19:00] ------------------------------------------------------------
+[17:19:00] Gravados: 795 produto(s) hoje. Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.csv
+[17:19:01] Terabyte: 14 pagina(s). Ja coletados hoje: 0.
+[17:19:01] [1/14] [placa de video] /hardware/placas-de-video
+[17:19:02]     25 produto(s) novo(s)
+[17:19:05] [2/14] [processador] /hardware/processadores
+[17:19:05]     40 produto(s) novo(s)
+[17:19:08] [3/14] [placa mae] /hardware/placas-mae
+[17:19:09]     40 produto(s) novo(s)
+[17:19:11] [4/14] [memoria ram] /hardware/memorias
+[17:19:12]     40 produto(s) novo(s)
+[17:19:15] [5/14] [armazenamento] /hardware/hard-disk
+[17:19:15]     25 produto(s) novo(s)
+[17:19:17] [6/14] [fonte] /fontes
+[17:19:17]     ! status 403 em https://www.terabyteshop.com.br/fontes
+[17:19:22]     ! status 403 em https://www.terabyteshop.com.br/fontes
+[17:19:34]     40 produto(s) novo(s)
+[17:19:36] [7/14] [gabinete] /gabinetes
+[17:19:37]     40 produto(s) novo(s)
+[17:19:40] [8/14] [cooler] /refrigeracao
+[17:19:40]     40 produto(s) novo(s)
+[17:19:43] [9/14] [monitor] /monitores
+[17:19:43]     25 produto(s) novo(s)
+[17:19:46] [10/14] [teclado] /perifericos/teclado
+[17:19:47]     40 produto(s) novo(s)
+[17:19:49] [11/14] [mouse] /perifericos/mouse
+[17:19:50]     40 produto(s) novo(s)
+[17:19:52] [12/14] [cadeiras gamer] /cadeira
+[17:19:53]     25 produto(s) novo(s)
+[17:19:56] [13/14] [computadores] /notebooks
+[17:19:56]     0 produto(s) novo(s)
+[17:19:59] [14/14] [computadores] /pc-gamer
+[17:20:00]     40 produto(s) novo(s)
+[17:20:00] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (1255 linha(s))
+[17:20:04] Google Sheets: aba 'historico' reescrita (1255 linha(s)).
+[17:20:04] ------------------------------------------------------------
+[17:20:04] Gravados: 460 produto(s) da Terabyte hoje.
+[17:20:08] Google Sheets: aba 'resumo' reescrita (1255 linha(s)).
+[17:20:08] ------------------------------------------------------------
+[17:20:08] Resumo: 1255 itens | 0 quedas relevantes | 0 bateram minimo | queda media 0.0%
+[17:20:08] Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\resumo.csv
+Coleta finalizada em 19/07/2026 17:20:08,86 
+ 
+===================================================== 
+Coleta iniciada em 20/07/2026 12:37:48,72 
+[12:37:49] KaBuM: 18 termo(s). Ja coletados hoje: 0.
+[12:37:49] [1/18] busca: 'placa de video' -> [placa de video] (ate 40)
+[12:37:56]     55 produto(s) novo(s)
+[12:37:58] [2/18] busca: 'processador' -> [processador] (ate 30)
+[12:38:05]     45 produto(s) novo(s)
+[12:38:07] [3/18] busca: 'placa mae' -> [placa mae] (ate 30)
+[12:38:14]     45 produto(s) novo(s)
+[12:38:16] [4/18] busca: 'memoria ram' -> [memoria ram] (ate 30)
+[12:38:23]     45 produto(s) novo(s)
+[12:38:25] [5/18] busca: 'ssd nvme' -> [armazenamento] (ate 30)
+===================================================== 
+Coleta iniciada em 20/07/2026 12:38:30,57 
+[12:38:30] KaBuM: 18 termo(s). Ja coletados hoje: 0.
+[12:38:30] [1/18] busca: 'placa de video' -> [placa de video] (ate 40)
+[12:38:41]     55 produto(s) novo(s)
+[12:38:43] [2/18] busca: 'processador' -> [processador] (ate 30)
+[12:38:52]     45 produto(s) novo(s)
+[12:38:54] [3/18] busca: 'placa mae' -> [placa mae] (ate 30)
+[12:39:14]     45 produto(s) novo(s)
+[12:39:16] [4/18] busca: 'memoria ram' -> [memoria ram] (ate 30)
+[12:39:23]     45 produto(s) novo(s)
+[12:39:25] [5/18] busca: 'ssd nvme' -> [armazenamento] (ate 30)
+[12:39:32]     45 produto(s) novo(s)
+[12:39:34] [6/18] busca: 'hd externo' -> [armazenamento] (ate 15)
+[12:39:40]     30 produto(s) novo(s)
+[12:39:42] [7/18] busca: 'fonte' -> [fonte] (ate 25)
+[12:39:49]     40 produto(s) novo(s)
+[12:39:51] [8/18] busca: 'gabinete' -> [gabinete] (ate 25)
+[12:39:58]     40 produto(s) novo(s)
+[12:40:00] [9/18] busca: 'water cooler' -> [cooler] (ate 20)
+[12:40:06]     35 produto(s) novo(s)
+[12:40:08] [10/18] busca: 'monitor' -> [monitor] (ate 40)
+[12:40:15]     55 produto(s) novo(s)
+[12:40:17] [11/18] busca: 'teclado' -> [teclado] (ate 30)
+[12:40:29]     45 produto(s) novo(s)
+[12:40:31] [12/18] busca: 'mouse' -> [mouse] (ate 30)
+[12:40:43]     45 produto(s) novo(s)
+[12:40:45] [13/18] busca: 'mousepad' -> [mousepad] (ate 20)
+[12:40:55]     35 produto(s) novo(s)
+[12:40:57] [14/18] busca: 'headset' -> [fones e headset] (ate 25)
+[12:41:10]     40 produto(s) novo(s)
+[12:41:12] [15/18] busca: 'fone de ouvido' -> [fones e headset] (ate 25)
+[12:41:25]     40 produto(s) novo(s)
+[12:41:27] [16/18] busca: 'cadeiras gamer' -> [cadeiras gamer] (ate 30)
+[12:41:37]     45 produto(s) novo(s)
+[12:41:39] [17/18] busca: 'celular e smartphone' -> [celular e smartphone] (ate 40)
+[12:41:46]     55 produto(s) novo(s)
+[12:41:48] [18/18] busca: 'computadores' -> [computadores] (ate 40)
+[12:41:54]     55 produto(s) novo(s)
+[12:41:55] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (2050 linha(s))
+[12:42:00] Google Sheets: aba 'historico' reescrita (2050 linha(s)).
+[12:42:00] ------------------------------------------------------------
+[12:42:00] Gravados: 795 produto(s) hoje. Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.csv
+===================================================== 
+Coleta iniciada em 20/07/2026 12:49:29,33 
+[12:49:29] KaBuM: 18 termo(s). Ja coletados hoje: 795.
+[12:49:29] [1/18] busca: 'placa de video' -> [placa de video] (ate 40)
+[12:49:36]     55 produto(s) novo(s)
+[12:49:38] [2/18] busca: 'processador' -> [processador] (ate 30)
+[12:49:45]     45 produto(s) novo(s)
+[12:49:47] [3/18] busca: 'placa mae' -> [placa mae] (ate 30)
+[12:49:54]     45 produto(s) novo(s)
+[12:49:56] [4/18] busca: 'memoria ram' -> [memoria ram] (ate 30)
+[12:50:03]     45 produto(s) novo(s)
+[12:50:05] [5/18] busca: 'ssd nvme' -> [armazenamento] (ate 30)
+[12:50:12]     45 produto(s) novo(s)
+[12:50:14] [6/18] busca: 'hd externo' -> [armazenamento] (ate 15)
+[12:50:21]     30 produto(s) novo(s)
+[12:50:23] [7/18] busca: 'fonte' -> [fonte] (ate 25)
+[12:50:30]     40 produto(s) novo(s)
+[12:50:32] [8/18] busca: 'gabinete' -> [gabinete] (ate 25)
+[12:50:40]     40 produto(s) novo(s)
+[12:50:42] [9/18] busca: 'water cooler' -> [cooler] (ate 20)
+[12:50:48]     35 produto(s) novo(s)
+[12:50:50] [10/18] busca: 'monitor' -> [monitor] (ate 40)
+[12:50:56]     55 produto(s) novo(s)
+[12:50:58] [11/18] busca: 'teclado' -> [teclado] (ate 30)
+[12:51:04]     45 produto(s) novo(s)
+[12:51:06] [12/18] busca: 'mouse' -> [mouse] (ate 30)
+[12:51:13]     45 produto(s) novo(s)
+[12:51:15] [13/18] busca: 'mousepad' -> [mousepad] (ate 20)
+[12:51:21]     35 produto(s) novo(s)
+[12:51:23] [14/18] busca: 'headset' -> [fones e headset] (ate 25)
+[12:51:30]     40 produto(s) novo(s)
+[12:51:32] [15/18] busca: 'fone de ouvido' -> [fones e headset] (ate 25)
+[12:51:42]     40 produto(s) novo(s)
+[12:51:44] [16/18] busca: 'cadeiras gamer' -> [cadeiras gamer] (ate 30)
+[12:51:50]     45 produto(s) novo(s)
+[12:51:52] [17/18] busca: 'celular e smartphone' -> [celular e smartphone] (ate 40)
+[12:51:58]     55 produto(s) novo(s)
+[12:52:00] [18/18] busca: 'computadores' -> [computadores] (ate 40)
+[12:52:14]     55 produto(s) novo(s)
+[12:52:15] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (2845 linha(s))
+[12:52:19] Google Sheets: aba 'historico' reescrita (2845 linha(s)).
+[12:52:19] ------------------------------------------------------------
+[12:52:19] Gravados: 795 produto(s) hoje. Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.csv
+[12:52:20] Terabyte: 14 pagina(s). Ja coletados hoje: 0.
+[12:52:20] [1/14] [placa de video] /hardware/placas-de-video
+[12:52:21]     40 produto(s) novo(s)
+[12:52:23] [2/14] [processador] /hardware/processadores
+[12:52:24]     40 produto(s) novo(s)
+[12:52:26] [3/14] [placa mae] /hardware/placas-mae
+[12:52:27]     40 produto(s) novo(s)
+[12:52:30] [4/14] [memoria ram] /hardware/memorias
+[12:52:30]     25 produto(s) novo(s)
+[12:52:33] [5/14] [armazenamento] /hardware/hard-disk
+[12:52:33]     40 produto(s) novo(s)
+[12:52:36] [6/14] [fonte] /fontes
+[12:52:37]     40 produto(s) novo(s)
+[12:52:39] [7/14] [gabinete] /gabinetes
+[12:52:40]     40 produto(s) novo(s)
+[12:52:42] [8/14] [cooler] /refrigeracao
+[12:52:43]     40 produto(s) novo(s)
+[12:52:46] [9/14] [monitor] /monitores
+[12:52:46]     25 produto(s) novo(s)
+[12:52:49] [10/14] [teclado] /perifericos/teclado
+[12:52:49]     40 produto(s) novo(s)
+[12:52:52] [11/14] [mouse] /perifericos/mouse
+[12:52:53]     40 produto(s) novo(s)
+[12:52:55] [12/14] [cadeiras gamer] /cadeira
+[12:52:56]     40 produto(s) novo(s)
+[12:52:58] [13/14] [computadores] /notebooks
+[12:52:59]     0 produto(s) novo(s)
+[12:53:02] [14/14] [computadores] /pc-gamer
+[12:53:02]     18 produto(s) novo(s)
+[12:53:03] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (3313 linha(s))
+[12:53:07] Google Sheets: aba 'historico' reescrita (3313 linha(s)).
+[12:53:07] ------------------------------------------------------------
+[12:53:07] Gravados: 468 produto(s) da Terabyte hoje.
+[12:53:11] Google Sheets: aba 'resumo' reescrita (2058 linha(s)).
+[12:53:11] ------------------------------------------------------------
+[12:53:11] Resumo: 2058 itens | 9 quedas relevantes | 949 bateram minimo | queda media -13.2%
+[12:53:11] Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\resumo.csv
+Coleta finalizada em 20/07/2026 12:53:11,98 
+ 
+===================================================== 
+Coleta iniciada em 21/07/2026  6:34:00,74 
+[06:34:01] KaBuM: 18 termo(s). Ja coletados hoje: 0.
+[06:34:01] [1/18] busca: 'placa de video' -> [placa de video] (ate 40)
+[06:34:08]     55 produto(s) novo(s)
+[06:34:10] [2/18] busca: 'processador' -> [processador] (ate 30)
+[06:34:17]     45 produto(s) novo(s)
+[06:34:19] [3/18] busca: 'placa mae' -> [placa mae] (ate 30)
+[06:34:26]     45 produto(s) novo(s)
+[06:34:28] [4/18] busca: 'memoria ram' -> [memoria ram] (ate 30)
+[06:34:35]     45 produto(s) novo(s)
+[06:34:37] [5/18] busca: 'ssd nvme' -> [armazenamento] (ate 30)
+[06:34:44]     45 produto(s) novo(s)
+[06:34:46] [6/18] busca: 'hd externo' -> [armazenamento] (ate 15)
+[06:34:53]     30 produto(s) novo(s)
+[06:34:55] [7/18] busca: 'fonte' -> [fonte] (ate 25)
+[06:35:01]     40 produto(s) novo(s)
+[06:35:03] [8/18] busca: 'gabinete' -> [gabinete] (ate 25)
+[06:35:10]     40 produto(s) novo(s)
+[06:35:12] [9/18] busca: 'water cooler' -> [cooler] (ate 20)
+[06:35:19]     35 produto(s) novo(s)
+[06:35:21] [10/18] busca: 'monitor' -> [monitor] (ate 40)
+[06:35:28]     55 produto(s) novo(s)
+[06:35:30] [11/18] busca: 'teclado' -> [teclado] (ate 30)
+[06:35:37]     45 produto(s) novo(s)
+[06:35:39] [12/18] busca: 'mouse' -> [mouse] (ate 30)
+[06:35:46]     45 produto(s) novo(s)
+[06:35:48] [13/18] busca: 'mousepad' -> [mousepad] (ate 20)
+[06:35:54]     35 produto(s) novo(s)
+[06:35:56] [14/18] busca: 'headset' -> [fones e headset] (ate 25)
+[06:36:02]     40 produto(s) novo(s)
+[06:36:04] [15/18] busca: 'fone de ouvido' -> [fones e headset] (ate 25)
+[06:36:11]     40 produto(s) novo(s)
+[06:36:13] [16/18] busca: 'cadeiras gamer' -> [cadeiras gamer] (ate 30)
+[06:36:19]     45 produto(s) novo(s)
+[06:36:21] [17/18] busca: 'celular e smartphone' -> [celular e smartphone] (ate 40)
+[06:36:28]     55 produto(s) novo(s)
+[06:36:30] [18/18] busca: 'computadores' -> [computadores] (ate 40)
+[06:36:37]     55 produto(s) novo(s)
+[06:36:40] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (4108 linha(s))
+[06:36:48] Google Sheets: aba 'historico' reescrita (4108 linha(s)).
+[06:36:48] ------------------------------------------------------------
+[06:36:48] Gravados: 795 produto(s) hoje. Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.csv
+[06:36:49] Terabyte: 14 pagina(s). Ja coletados hoje: 0.
+[06:36:49] [1/14] [placa de video] /hardware/placas-de-video
+[06:36:50]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-de-video
+[06:36:55]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-de-video
+[06:37:05]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-de-video
+[06:37:05]     0 produto(s) novo(s)
+[06:37:07] [2/14] [processador] /hardware/processadores
+[06:37:07]     ! status 403 em https://www.terabyteshop.com.br/hardware/processadores
+[06:37:12]     ! status 403 em https://www.terabyteshop.com.br/hardware/processadores
+[06:37:22]     ! status 403 em https://www.terabyteshop.com.br/hardware/processadores
+[06:37:22]     0 produto(s) novo(s)
+[06:37:25] [3/14] [placa mae] /hardware/placas-mae
+[06:37:25]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-mae
+[06:37:30]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-mae
+[06:37:40]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-mae
+[06:37:40]     0 produto(s) novo(s)
+[06:37:43] [4/14] [memoria ram] /hardware/memorias
+[06:37:43]     ! status 403 em https://www.terabyteshop.com.br/hardware/memorias
+[06:37:48]     ! status 403 em https://www.terabyteshop.com.br/hardware/memorias
+[06:37:58]     ! status 403 em https://www.terabyteshop.com.br/hardware/memorias
+[06:37:58]     0 produto(s) novo(s)
+[06:38:00] [5/14] [armazenamento] /hardware/hard-disk
+[06:38:00]     ! status 403 em https://www.terabyteshop.com.br/hardware/hard-disk
+[06:38:05]     ! status 403 em https://www.terabyteshop.com.br/hardware/hard-disk
+[06:38:15]     ! status 403 em https://www.terabyteshop.com.br/hardware/hard-disk
+[06:38:15]     0 produto(s) novo(s)
+[06:38:18] [6/14] [fonte] /fontes
+[06:38:18]     ! status 403 em https://www.terabyteshop.com.br/fontes
+[06:38:23]     ! status 403 em https://www.terabyteshop.com.br/fontes
+[06:38:34]     ! status 403 em https://www.terabyteshop.com.br/fontes
+[06:38:34]     0 produto(s) novo(s)
+[06:38:36] [7/14] [gabinete] /gabinetes
+[06:38:37]     40 produto(s) novo(s)
+[06:38:39] [8/14] [cooler] /refrigeracao
+[06:38:39]     ! status 403 em https://www.terabyteshop.com.br/refrigeracao
+[06:38:44]     ! status 403 em https://www.terabyteshop.com.br/refrigeracao
+[06:38:55]     ! status 403 em https://www.terabyteshop.com.br/refrigeracao
+[06:38:55]     0 produto(s) novo(s)
+[06:38:57] [9/14] [monitor] /monitores
+[06:38:58]     40 produto(s) novo(s)
+[06:39:00] [10/14] [teclado] /perifericos/teclado
+[06:39:00]     ! status 403 em https://www.terabyteshop.com.br/perifericos/teclado
+[06:39:05]     ! status 403 em https://www.terabyteshop.com.br/perifericos/teclado
+[06:39:15]     ! status 403 em https://www.terabyteshop.com.br/perifericos/teclado
+[06:39:15]     0 produto(s) novo(s)
+[06:39:18] [11/14] [mouse] /perifericos/mouse
+[06:39:18]     ! status 403 em https://www.terabyteshop.com.br/perifericos/mouse
+[06:39:23]     ! status 403 em https://www.terabyteshop.com.br/perifericos/mouse
+[06:39:33]     ! status 403 em https://www.terabyteshop.com.br/perifericos/mouse
+[06:39:33]     0 produto(s) novo(s)
+[06:39:36] [12/14] [cadeiras gamer] /cadeira
+[06:39:36]     ! status 403 em https://www.terabyteshop.com.br/cadeira
+[06:39:41]     ! status 403 em https://www.terabyteshop.com.br/cadeira
+[06:39:51]     ! status 403 em https://www.terabyteshop.com.br/cadeira
+[06:39:51]     0 produto(s) novo(s)
+[06:39:53] [13/14] [computadores] /notebooks
+[06:39:54]     0 produto(s) novo(s)
+[06:39:56] [14/14] [computadores] /pc-gamer
+[06:39:56]     ! status 403 em https://www.terabyteshop.com.br/pc-gamer
+[06:40:01]     ! status 403 em https://www.terabyteshop.com.br/pc-gamer
+[06:40:12]     ! status 403 em https://www.terabyteshop.com.br/pc-gamer
+[06:40:12]     0 produto(s) novo(s)
+[06:40:13] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (4188 linha(s))
+[06:40:20] Google Sheets: aba 'historico' reescrita (4188 linha(s)).
+[06:40:20] ------------------------------------------------------------
+[06:40:20] Gravados: 80 produto(s) da Terabyte hoje.
+[06:40:26] Google Sheets: aba 'resumo' reescrita (875 linha(s)).
+[06:40:26] ------------------------------------------------------------
+[06:40:26] Resumo: 875 itens | 1 quedas relevantes | 822 bateram minimo | queda media -13.2%
+[06:40:26] Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\resumo.csv
+Coleta finalizada em 21/07/2026  6:40:26,47 
+ 
+===================================================== 
+Coleta iniciada em 22/07/2026  6:50:27,70 
+[06:50:28] KaBuM: 18 termo(s). Ja coletados hoje: 0.
+[06:50:28] [1/18] busca: 'placa de video' -> [placa de video] (ate 40)
+[06:50:35]     55 produto(s) novo(s)
+[06:50:37] [2/18] busca: 'processador' -> [processador] (ate 30)
+[06:50:43]     45 produto(s) novo(s)
+[06:50:45] [3/18] busca: 'placa mae' -> [placa mae] (ate 30)
+[06:50:52]     45 produto(s) novo(s)
+[06:50:54] [4/18] busca: 'memoria ram' -> [memoria ram] (ate 30)
+[06:51:00]     45 produto(s) novo(s)
+[06:51:02] [5/18] busca: 'ssd nvme' -> [armazenamento] (ate 30)
+[06:51:09]     45 produto(s) novo(s)
+[06:51:11] [6/18] busca: 'hd externo' -> [armazenamento] (ate 15)
+[06:51:18]     30 produto(s) novo(s)
+[06:51:20] [7/18] busca: 'fonte' -> [fonte] (ate 25)
+[06:51:26]     40 produto(s) novo(s)
+[06:51:28] [8/18] busca: 'gabinete' -> [gabinete] (ate 25)
+[06:51:36]     40 produto(s) novo(s)
+[06:51:38] [9/18] busca: 'water cooler' -> [cooler] (ate 20)
+[06:51:44]     35 produto(s) novo(s)
+[06:51:46] [10/18] busca: 'monitor' -> [monitor] (ate 40)
+[06:51:53]     55 produto(s) novo(s)
+[06:51:55] [11/18] busca: 'teclado' -> [teclado] (ate 30)
+[06:52:02]     45 produto(s) novo(s)
+[06:52:04] [12/18] busca: 'mouse' -> [mouse] (ate 30)
+[06:52:11]     45 produto(s) novo(s)
+[06:52:13] [13/18] busca: 'mousepad' -> [mousepad] (ate 20)
+[06:52:20]     35 produto(s) novo(s)
+[06:52:22] [14/18] busca: 'headset' -> [fones e headset] (ate 25)
+[06:52:31]     40 produto(s) novo(s)
+[06:52:33] [15/18] busca: 'fone de ouvido' -> [fones e headset] (ate 25)
+[06:52:39]     40 produto(s) novo(s)
+[06:52:41] [16/18] busca: 'cadeiras gamer' -> [cadeiras gamer] (ate 30)
+[06:52:48]     45 produto(s) novo(s)
+[06:52:50] [17/18] busca: 'celular e smartphone' -> [celular e smartphone] (ate 40)
+[06:52:57]     55 produto(s) novo(s)
+[06:52:59] [18/18] busca: 'computadores' -> [computadores] (ate 40)
+[06:53:06]     55 produto(s) novo(s)
+[06:53:07] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (4983 linha(s))
+[06:53:13] Google Sheets: aba 'historico' reescrita (4983 linha(s)).
+[06:53:13] ------------------------------------------------------------
+[06:53:13] Gravados: 795 produto(s) hoje. Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.csv
+[06:53:14] Terabyte: 14 pagina(s). Ja coletados hoje: 0.
+[06:53:14] [1/14] [placa de video] /hardware/placas-de-video
+[06:53:15]     40 produto(s) novo(s)
+[06:53:17] [2/14] [processador] /hardware/processadores
+[06:53:18]     40 produto(s) novo(s)
+[06:53:20] [3/14] [placa mae] /hardware/placas-mae
+[06:53:21]     40 produto(s) novo(s)
+[06:53:23] [4/14] [memoria ram] /hardware/memorias
+[06:53:24]     40 produto(s) novo(s)
+[06:53:27] [5/14] [armazenamento] /hardware/hard-disk
+[06:53:27]     40 produto(s) novo(s)
+[06:53:30] [6/14] [fonte] /fontes
+[06:53:30]     25 produto(s) novo(s)
+[06:53:33] [7/14] [gabinete] /gabinetes
+[06:53:33]     40 produto(s) novo(s)
+[06:53:36] [8/14] [cooler] /refrigeracao
+[06:53:37]     40 produto(s) novo(s)
+[06:53:39] [9/14] [monitor] /monitores
+[06:53:40]     40 produto(s) novo(s)
+[06:53:42] [10/14] [teclado] /perifericos/teclado
+[06:53:43]     25 produto(s) novo(s)
+[06:53:45] [11/14] [mouse] /perifericos/mouse
+[06:53:46]     40 produto(s) novo(s)
+[06:53:49] [12/14] [cadeiras gamer] /cadeira
+[06:53:49]     25 produto(s) novo(s)
+[06:53:52] [13/14] [computadores] /notebooks
+[06:53:52]     0 produto(s) novo(s)
+[06:53:55] [14/14] [computadores] /pc-gamer
+[06:53:55]     18 produto(s) novo(s)
+[06:53:56] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (5436 linha(s))
+[06:54:01] Google Sheets: aba 'historico' reescrita (5436 linha(s)).
+[06:54:01] ------------------------------------------------------------
+[06:54:01] Gravados: 453 produto(s) da Terabyte hoje.
+[06:54:02] Pichau: 4 produto(s). Ja coletados hoje: 0. Ritmo: 15-30s entre itens.
+Traceback (most recent call last):
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor.py", line 457, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor.py", line 453, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor.py", line 315, in cmd_coletar
+    browser, ctx = abrir_navegador(pw, args.headful)
+                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor.py", line 201, in abrir_navegador
+    browser = pw.chromium.launch(
+        headless=not headful,
+        args=["--disable-blink-features=AutomationControlled"],
+    )
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 16515, in launch
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.launch(
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<17 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_browser_type.py", line 97, in launch
+    await self._channel.send(
+        "launch", TimeoutSettings.launch_timeout, params
+    )
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 563, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch: Executable doesn't exist at C:\Users\Pablo Padilha\AppData\Local\ms-playwright\chromium_headless_shell-1228\chrome-headless-shell-win64\chrome-headless-shell.exe
+\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557
+\u2551 Looks like Playwright was just installed or updated.       \u2551
+\u2551 Please run the following command to download new browsers: \u2551
+\u2551                                                            \u2551
+\u2551     playwright install                                     \u2551
+\u2551                                                            \u2551
+\u2551 <3 Playwright Team                                         \u2551
+\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d
+[06:54:07] Google Sheets: aba 'resumo' reescrita (1248 linha(s)).
+[06:54:07] ------------------------------------------------------------
+[06:54:07] Resumo: 1248 itens | 62 quedas relevantes | 1117 bateram minimo | queda media -13.1%
+[06:54:07] Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\resumo.csv
+Coleta finalizada em 22/07/2026  6:54:07,19 
+ 
+===================================================== 
+Coleta iniciada em 22/07/2026 19:41:15,43 
+[19:41:15] KaBuM: 18 termo(s). Ja coletados hoje: 795.
+[19:41:15] [1/18] busca: 'placa de video' -> [placa de video] (ate 40)
+[19:41:23]     55 produto(s) novo(s)
+[19:41:25] [2/18] busca: 'processador' -> [processador] (ate 30)
+[19:41:31]     45 produto(s) novo(s)
+[19:41:33] [3/18] busca: 'placa mae' -> [placa mae] (ate 30)
+[19:41:38]     45 produto(s) novo(s)
+[19:41:40] [4/18] busca: 'memoria ram' -> [memoria ram] (ate 30)
+[19:41:47]     45 produto(s) novo(s)
+[19:41:49] [5/18] busca: 'ssd nvme' -> [armazenamento] (ate 30)
+[19:41:55]     45 produto(s) novo(s)
+[19:41:57] [6/18] busca: 'hd externo' -> [armazenamento] (ate 15)
+[19:42:03]     30 produto(s) novo(s)
+[19:42:05] [7/18] busca: 'fonte' -> [fonte] (ate 25)
+[19:42:12]     40 produto(s) novo(s)
+[19:42:14] [8/18] busca: 'gabinete' -> [gabinete] (ate 25)
+[19:42:19]     40 produto(s) novo(s)
+[19:42:21] [9/18] busca: 'water cooler' -> [cooler] (ate 20)
+[19:42:28]     35 produto(s) novo(s)
+[19:42:30] [10/18] busca: 'monitor' -> [monitor] (ate 40)
+[19:42:36]     55 produto(s) novo(s)
+[19:42:38] [11/18] busca: 'teclado' -> [teclado] (ate 30)
+[19:42:44]     45 produto(s) novo(s)
+[19:42:46] [12/18] busca: 'mouse' -> [mouse] (ate 30)
+[19:42:53]     45 produto(s) novo(s)
+[19:42:55] [13/18] busca: 'mousepad' -> [mousepad] (ate 20)
+[19:43:02]     35 produto(s) novo(s)
+[19:43:04] [14/18] busca: 'headset' -> [fones e headset] (ate 25)
+[19:43:10]     40 produto(s) novo(s)
+[19:43:12] [15/18] busca: 'fone de ouvido' -> [fones e headset] (ate 25)
+[19:43:19]     40 produto(s) novo(s)
+[19:43:21] [16/18] busca: 'cadeiras gamer' -> [cadeiras gamer] (ate 30)
+[19:43:27]     45 produto(s) novo(s)
+[19:43:29] [17/18] busca: 'celular e smartphone' -> [celular e smartphone] (ate 40)
+[19:43:35]     55 produto(s) novo(s)
+[19:43:37] [18/18] busca: 'computadores' -> [computadores] (ate 40)
+[19:43:43]     55 produto(s) novo(s)
+[19:43:44] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (6712 linha(s))
+[19:43:49] Google Sheets: aba 'historico' reescrita (6712 linha(s)).
+[19:43:49] ------------------------------------------------------------
+[19:43:49] Gravados: 795 produto(s) hoje. Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.csv
+[19:43:50] Terabyte: 14 pagina(s). Ja coletados hoje: 453.
+[19:43:50] [1/14] [placa de video] /hardware/placas-de-video
+[19:43:51]     40 produto(s) novo(s)
+[19:43:54] [2/14] [processador] /hardware/processadores
+[19:43:54]     5 produto(s) novo(s)
+[19:43:57] [3/14] [placa mae] /hardware/placas-mae
+[19:43:58]     40 produto(s) novo(s)
+[19:44:00] [4/14] [memoria ram] /hardware/memorias
+[19:44:01]     40 produto(s) novo(s)
+[19:44:03] [5/14] [armazenamento] /hardware/hard-disk
+[19:44:04]     23 produto(s) novo(s)
+[19:44:06] [6/14] [fonte] /fontes
+[19:44:07]     40 produto(s) novo(s)
+[19:44:10] [7/14] [gabinete] /gabinetes
+[19:44:11]     2 produto(s) novo(s)
+[19:44:13] [8/14] [cooler] /refrigeracao
+[19:44:14]     40 produto(s) novo(s)
+[19:44:16] [9/14] [monitor] /monitores
+[19:44:17]     40 produto(s) novo(s)
+[19:44:19] [10/14] [teclado] /perifericos/teclado
+[19:44:20]     40 produto(s) novo(s)
+[19:44:23] [11/14] [mouse] /perifericos/mouse
+[19:44:23]     30 produto(s) novo(s)
+[19:44:26] [12/14] [cadeiras gamer] /cadeira
+[19:44:26]     40 produto(s) novo(s)
+[19:44:29] [13/14] [computadores] /notebooks
+[19:44:29]     0 produto(s) novo(s)
+[19:44:32] [14/14] [computadores] /pc-gamer
+[19:44:33]     3 produto(s) novo(s)
+[19:44:34] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (7095 linha(s))
+[19:44:40] Google Sheets: aba 'historico' reescrita (7095 linha(s)).
+[19:44:40] ------------------------------------------------------------
+[19:44:40] Gravados: 383 produto(s) da Terabyte hoje.
+[19:44:40] Pichau: 4 produto(s). Ja coletados hoje: 0. Ritmo: 15-30s entre itens.
+Traceback (most recent call last):
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor.py", line 457, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor.py", line 453, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor.py", line 315, in cmd_coletar
+    browser, ctx = abrir_navegador(pw, args.headful)
+                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor.py", line 201, in abrir_navegador
+    browser = pw.chromium.launch(
+        headless=not headful,
+        args=["--disable-blink-features=AutomationControlled"],
+    )
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 16515, in launch
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.launch(
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<17 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_browser_type.py", line 97, in launch
+    await self._channel.send(
+        "launch", TimeoutSettings.launch_timeout, params
+    )
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 563, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch: Executable doesn't exist at C:\Users\Pablo Padilha\AppData\Local\ms-playwright\chromium_headless_shell-1228\chrome-headless-shell-win64\chrome-headless-shell.exe
+\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557
+\u2551 Looks like Playwright was just installed or updated.       \u2551
+\u2551 Please run the following command to download new browsers: \u2551
+\u2551                                                            \u2551
+\u2551     playwright install                                     \u2551
+\u2551                                                            \u2551
+\u2551 <3 Playwright Team                                         \u2551
+\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d
+[19:44:41] Amazon: 18 busca(s), ate 1 pagina(s) cada. Ja coletados hoje: 481. headless.
+Traceback (most recent call last):
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_amazon.py", line 380, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_amazon.py", line 376, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_amazon.py", line 291, in cmd_coletar
+    browser, ctx = abrir_navegador(pw, args.headful)
+                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_amazon.py", line 194, in abrir_navegador
+    browser = pw.chromium.launch(
+        headless=not headful,
+        args=["--disable-blink-features=AutomationControlled"],
+    )
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 16515, in launch
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.launch(
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<17 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_browser_type.py", line 97, in launch
+    await self._channel.send(
+        "launch", TimeoutSettings.launch_timeout, params
+    )
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 563, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch: Executable doesn't exist at C:\Users\Pablo Padilha\AppData\Local\ms-playwright\chromium_headless_shell-1228\chrome-headless-shell-win64\chrome-headless-shell.exe
+\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557
+\u2551 Looks like Playwright was just installed or updated.       \u2551
+\u2551 Please run the following command to download new browsers: \u2551
+\u2551                                                            \u2551
+\u2551     playwright install                                     \u2551
+\u2551                                                            \u2551
+\u2551 <3 Playwright Team                                         \u2551
+\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d
+[19:44:45] Google Sheets: aba 'resumo' reescrita (2907 linha(s)).
+[19:44:45] ------------------------------------------------------------
+[19:44:45] Resumo: 2907 itens | 73 quedas relevantes | 1688 bateram minimo | queda media -11.9%
+[19:44:45] Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\resumo.csv
+Coleta finalizada em 22/07/2026 19:44:45,28 
+ 
+===================================================== 
+Coleta iniciada em 23/07/2026  6:35:54,02 
+[06:35:54] KaBuM: 18 termo(s). Ja coletados hoje: 0.
+[06:35:54] [1/18] busca: 'placa de video' -> [placa de video] (ate 40)
+[06:36:01]     55 produto(s) novo(s)
+[06:36:03] [2/18] busca: 'processador' -> [processador] (ate 30)
+[06:36:09]     45 produto(s) novo(s)
+[06:36:11] [3/18] busca: 'placa mae' -> [placa mae] (ate 30)
+[06:36:18]     45 produto(s) novo(s)
+[06:36:20] [4/18] busca: 'memoria ram' -> [memoria ram] (ate 30)
+[06:36:27]     45 produto(s) novo(s)
+[06:36:29] [5/18] busca: 'ssd nvme' -> [armazenamento] (ate 30)
+[06:36:40]     45 produto(s) novo(s)
+[06:36:42] [6/18] busca: 'hd externo' -> [armazenamento] (ate 15)
+[06:36:49]     30 produto(s) novo(s)
+[06:36:51] [7/18] busca: 'fonte' -> [fonte] (ate 25)
+[06:36:58]     40 produto(s) novo(s)
+[06:37:00] [8/18] busca: 'gabinete' -> [gabinete] (ate 25)
+[06:37:06]     40 produto(s) novo(s)
+[06:37:08] [9/18] busca: 'water cooler' -> [cooler] (ate 20)
+[06:37:15]     35 produto(s) novo(s)
+[06:37:17] [10/18] busca: 'monitor' -> [monitor] (ate 40)
+[06:37:24]     55 produto(s) novo(s)
+[06:37:26] [11/18] busca: 'teclado' -> [teclado] (ate 30)
+[06:37:34]     45 produto(s) novo(s)
+[06:37:36] [12/18] busca: 'mouse' -> [mouse] (ate 30)
+[06:37:43]     45 produto(s) novo(s)
+[06:37:45] [13/18] busca: 'mousepad' -> [mousepad] (ate 20)
+[06:37:51]     35 produto(s) novo(s)
+[06:37:53] [14/18] busca: 'headset' -> [fones e headset] (ate 25)
+[06:38:00]     40 produto(s) novo(s)
+[06:38:02] [15/18] busca: 'fone de ouvido' -> [fones e headset] (ate 25)
+[06:38:09]     40 produto(s) novo(s)
+[06:38:11] [16/18] busca: 'cadeiras gamer' -> [cadeiras gamer] (ate 30)
+[06:38:18]     45 produto(s) novo(s)
+[06:38:20] [17/18] busca: 'celular e smartphone' -> [celular e smartphone] (ate 40)
+[06:38:27]     55 produto(s) novo(s)
+[06:38:29] [18/18] busca: 'computadores' -> [computadores] (ate 40)
+[06:38:35]     55 produto(s) novo(s)
+[06:38:37] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (8854 linha(s))
+[06:38:44] Google Sheets: aba 'historico' reescrita (8854 linha(s)).
+[06:38:44] ------------------------------------------------------------
+[06:38:44] Gravados: 795 produto(s) hoje. Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.csv
+[06:38:45] Terabyte: 14 pagina(s). Ja coletados hoje: 0.
+[06:38:45] [1/14] [placa de video] /hardware/placas-de-video
+[06:38:46]     40 produto(s) novo(s)
+[06:38:48] [2/14] [processador] /hardware/processadores
+[06:38:49]     40 produto(s) novo(s)
+[06:38:51] [3/14] [placa mae] /hardware/placas-mae
+[06:38:52]     25 produto(s) novo(s)
+[06:38:55] [4/14] [memoria ram] /hardware/memorias
+[06:38:55]     40 produto(s) novo(s)
+[06:38:58] [5/14] [armazenamento] /hardware/hard-disk
+[06:38:58]     ! status 403 em https://www.terabyteshop.com.br/hardware/hard-disk
+[06:39:03]     ! status 403 em https://www.terabyteshop.com.br/hardware/hard-disk
+[06:39:13]     40 produto(s) novo(s)
+[06:39:16] [6/14] [fonte] /fontes
+[06:39:16]     ! status 403 em https://www.terabyteshop.com.br/fontes
+[06:39:21]     ! status 403 em https://www.terabyteshop.com.br/fontes
+[06:39:32]     25 produto(s) novo(s)
+[06:39:34] [7/14] [gabinete] /gabinetes
+[06:39:34]     ! status 403 em https://www.terabyteshop.com.br/gabinetes
+[06:39:39]     ! status 403 em https://www.terabyteshop.com.br/gabinetes
+[06:39:50]     40 produto(s) novo(s)
+[06:39:53] [8/14] [cooler] /refrigeracao
+[06:39:53]     40 produto(s) novo(s)
+[06:39:56] [9/14] [monitor] /monitores
+[06:39:56]     ! status 403 em https://www.terabyteshop.com.br/monitores
+[06:40:02]     40 produto(s) novo(s)
+[06:40:04] [10/14] [teclado] /perifericos/teclado
+[06:40:05]     40 produto(s) novo(s)
+[06:40:08] [11/14] [mouse] /perifericos/mouse
+[06:40:08]     40 produto(s) novo(s)
+[06:40:11] [12/14] [cadeiras gamer] /cadeira
+[06:40:11]     ! status 403 em https://www.terabyteshop.com.br/cadeira
+[06:40:16]     25 produto(s) novo(s)
+[06:40:19] [13/14] [computadores] /notebooks
+[06:40:20]     0 produto(s) novo(s)
+[06:40:22] [14/14] [computadores] /pc-gamer
+[06:40:23]     18 produto(s) novo(s)
+[06:40:25] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (9307 linha(s))
+[06:40:30] Google Sheets: aba 'historico' reescrita (9307 linha(s)).
+[06:40:30] ------------------------------------------------------------
+[06:40:30] Gravados: 453 produto(s) da Terabyte hoje.
+[06:40:31] Pichau: 17 busca(s), ate 1 pagina(s) cada. Ja coletados hoje: 0. HEADFUL (janela abre).
+[06:40:39] warm-up: Pichau - Os Melhores Preços do Brasil
+[06:40:39] == 'placa de video' (cat: placa de video, ate 40) ==
+[06:40:41]    pag 1: +36 (total da busca: 36)
+[06:40:57] == 'processador' (cat: processador, ate 30) ==
+[06:41:01]    pag 1: +30 (total da busca: 30)
+[06:41:12] == 'placa mae' (cat: placa mae, ate 30) ==
+[06:41:16]    pag 1: +12 (total da busca: 12)
+[06:41:29] == 'memoria ram' (cat: memoria ram, ate 30) ==
+[06:41:33]    pag 1: +30 (total da busca: 30)
+[06:41:49] == 'ssd nvme' (cat: armazenamento, ate 30) ==
+[06:41:52]    pag 1: +30 (total da busca: 30)
+[06:42:05] == 'hd externo' (cat: armazenamento, ate 15) ==
+[06:42:09]    pag 1: +15 (total da busca: 15)
+[06:42:25] == 'fonte atx' (cat: fonte, ate 25) ==
+[06:42:28]    pag 1: +25 (total da busca: 25)
+[06:42:46] == 'gabinete gamer' (cat: gabinete, ate 25) ==
+[06:42:50]    pag 1: +25 (total da busca: 25)
+[06:43:08] == 'water cooler' (cat: cooler, ate 20) ==
+[06:43:09]    pag 1: +20 (total da busca: 20)
+[06:43:26] == 'monitor' (cat: monitor, ate 40) ==
+[06:43:31]    pag 1: +20 (total da busca: 20)
+[06:43:42] == 'teclado' (cat: teclado, ate 30) ==
+[06:43:46]    pag 1: +9 (total da busca: 9)
+[06:44:00] == 'mouse' (cat: mouse, ate 30) ==
+[06:44:04]    pag 1: +3 (total da busca: 3)
+[06:44:19] == 'mousepad' (cat: mousepad, ate 20) ==
+[06:44:22]    pag 1: +20 (total da busca: 20)
+[06:44:38] == 'headset gamer' (cat: fones e headset, ate 25) ==
+[06:44:42]    pag 1: +25 (total da busca: 25)
+[06:44:53] == 'fone de ouvido' (cat: fones e headset, ate 25) ==
+[06:44:58]    pag 1: +25 (total da busca: 25)
+[06:45:09] == 'cadeira gamer' (cat: cadeiras gamer, ate 30) ==
+[06:45:13]    pag 1: +29 (total da busca: 29)
+[06:45:25] == 'computador' (cat: computadores, ate 40) ==
+[06:45:32]    pag 1: +36 (total da busca: 36)
+[06:45:45] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (9697 linha(s))
+[06:45:51] Google Sheets: aba 'historico' reescrita (9697 linha(s)).
+[06:45:51] ------------------------------------------------------------
+[06:45:51] OK: 390 produto(s) | bloqueios: 0
+[06:45:52] Amazon: 18 busca(s), ate 1 pagina(s) cada. Ja coletados hoje: 0. headless.
+Traceback (most recent call last):
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_amazon.py", line 380, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_amazon.py", line 376, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_amazon.py", line 291, in cmd_coletar
+    browser, ctx = abrir_navegador(pw, args.headful)
+                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_amazon.py", line 194, in abrir_navegador
+    browser = pw.chromium.launch(
+        headless=not headful,
+        args=["--disable-blink-features=AutomationControlled"],
+    )
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 16515, in launch
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.launch(
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<17 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_browser_type.py", line 97, in launch
+    await self._channel.send(
+        "launch", TimeoutSettings.launch_timeout, params
+    )
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 563, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch: Executable doesn't exist at C:\Users\Pablo Padilha\AppData\Local\ms-playwright\chromium_headless_shell-1228\chrome-headless-shell-win64\chrome-headless-shell.exe
+\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557
+\u2551 Looks like Playwright was just installed or updated.       \u2551
+\u2551 Please run the following command to download new browsers: \u2551
+\u2551                                                            \u2551
+\u2551     playwright install                                     \u2551
+\u2551                                                            \u2551
+\u2551 <3 Playwright Team                                         \u2551
+\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d
+[06:45:53] Mercado Livre: 18 busca(s), ate 1 pagina(s) cada. Ja coletados hoje: 0. headless.
+Traceback (most recent call last):
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_ml.py", line 359, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_ml.py", line 355, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_ml.py", line 273, in cmd_coletar
+    browser, ctx = abrir_navegador(pw, args.headful)
+                   ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\coletor_ml.py", line 188, in abrir_navegador
+    browser = pw.chromium.launch(
+        headless=not headful,
+        args=["--disable-blink-features=AutomationControlled"],
+    )
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 16515, in launch
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.launch(
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<17 lines>...
+        )
+        ^
+    )
+    ^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_browser_type.py", line 97, in launch
+    await self._channel.send(
+        "launch", TimeoutSettings.launch_timeout, params
+    )
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\Pablo Padilha\AppData\Local\pichau-monitor\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 563, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch: Executable doesn't exist at C:\Users\Pablo Padilha\AppData\Local\ms-playwright\chromium_headless_shell-1228\chrome-headless-shell-win64\chrome-headless-shell.exe
+\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557
+\u2551 Looks like Playwright was just installed or updated.       \u2551
+\u2551 Please run the following command to download new browsers: \u2551
+\u2551                                                            \u2551
+\u2551     playwright install                                     \u2551
+\u2551                                                            \u2551
+\u2551 <3 Playwright Team                                         \u2551
+\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d
+[06:45:57] Google Sheets: aba 'resumo' reescrita (1638 linha(s)).
+[06:45:57] ------------------------------------------------------------
+[06:45:57] Resumo: 1638 itens | 53 quedas relevantes | 1406 bateram minimo | queda media -83.7%
+[06:45:57] Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\resumo.csv
+[06:45:59] Google Sheets: aba 'comparativo' reescrita (61 linha(s)).
+[06:45:59] ------------------------------------------------------------
+[06:45:59] Comparativo: 61 produtos casados em 2+ lojas (de 622 com DNA extraido).
+[06:45:59]    processador        16 casados
+[06:45:59]    placa de video     15 casados
+[06:45:59]    fonte              12 casados
+[06:45:59]    memoria ram        10 casados
+[06:45:59]    armazenamento      8 casados
+[06:45:59] Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\comparativo.csv
+Coleta finalizada em 23/07/2026  6:45:59,47 
+ 
+===================================================== 
+Coleta iniciada em 24/07/2026  6:36:56,13 
+[06:36:57] KaBuM: 18 termo(s). Ja coletados hoje: 0.
+[06:36:57] [1/18] busca: 'placa de video' -> [placa de video] (ate 40)
+[06:37:04]     55 produto(s) novo(s)
+[06:37:06] [2/18] busca: 'processador' -> [processador] (ate 30)
+[06:37:12]     45 produto(s) novo(s)
+[06:37:14] [3/18] busca: 'placa mae' -> [placa mae] (ate 30)
+[06:37:21]     45 produto(s) novo(s)
+[06:37:23] [4/18] busca: 'memoria ram' -> [memoria ram] (ate 30)
+[06:37:30]     45 produto(s) novo(s)
+[06:37:32] [5/18] busca: 'ssd nvme' -> [armazenamento] (ate 30)
+[06:37:39]     45 produto(s) novo(s)
+[06:37:41] [6/18] busca: 'hd externo' -> [armazenamento] (ate 15)
+[06:37:48]     30 produto(s) novo(s)
+[06:37:50] [7/18] busca: 'fonte' -> [fonte] (ate 25)
+[06:37:57]     40 produto(s) novo(s)
+[06:37:59] [8/18] busca: 'gabinete' -> [gabinete] (ate 25)
+[06:38:06]     40 produto(s) novo(s)
+[06:38:08] [9/18] busca: 'water cooler' -> [cooler] (ate 20)
+[06:38:15]     35 produto(s) novo(s)
+[06:38:17] [10/18] busca: 'monitor' -> [monitor] (ate 40)
+[06:38:24]     55 produto(s) novo(s)
+[06:38:26] [11/18] busca: 'teclado' -> [teclado] (ate 30)
+[06:38:33]     45 produto(s) novo(s)
+[06:38:35] [12/18] busca: 'mouse' -> [mouse] (ate 30)
+[06:38:42]     45 produto(s) novo(s)
+[06:38:44] [13/18] busca: 'mousepad' -> [mousepad] (ate 20)
+[06:38:51]     35 produto(s) novo(s)
+[06:38:53] [14/18] busca: 'headset' -> [fones e headset] (ate 25)
+[06:39:00]     40 produto(s) novo(s)
+[06:39:02] [15/18] busca: 'fone de ouvido' -> [fones e headset] (ate 25)
+[06:39:09]     40 produto(s) novo(s)
+[06:39:11] [16/18] busca: 'cadeiras gamer' -> [cadeiras gamer] (ate 30)
+[06:39:26]     45 produto(s) novo(s)
+[06:39:28] [17/18] busca: 'celular e smartphone' -> [celular e smartphone] (ate 40)
+[06:39:34]     55 produto(s) novo(s)
+[06:39:36] [18/18] busca: 'computadores' -> [computadores] (ate 40)
+[06:39:43]     55 produto(s) novo(s)
+[06:39:47] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (11533 linha(s))
+[06:39:57] Google Sheets: aba 'historico' reescrita (11533 linha(s)).
+[06:39:57] ------------------------------------------------------------
+[06:39:57] Gravados: 795 produto(s) hoje. Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.csv
+[06:39:58] Terabyte: 14 pagina(s). Ja coletados hoje: 0.
+[06:39:58] [1/14] [placa de video] /hardware/placas-de-video
+[06:39:58]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-de-video
+[06:40:03]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-de-video
+[06:40:13]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-de-video
+[06:40:13]     0 produto(s) novo(s)
+[06:40:15] [2/14] [processador] /hardware/processadores
+[06:40:15]     ! status 403 em https://www.terabyteshop.com.br/hardware/processadores
+[06:40:20]     ! status 403 em https://www.terabyteshop.com.br/hardware/processadores
+[06:40:30]     ! status 403 em https://www.terabyteshop.com.br/hardware/processadores
+[06:40:30]     0 produto(s) novo(s)
+[06:40:33] [3/14] [placa mae] /hardware/placas-mae
+[06:40:33]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-mae
+[06:40:38]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-mae
+[06:40:48]     ! status 403 em https://www.terabyteshop.com.br/hardware/placas-mae
+[06:40:48]     0 produto(s) novo(s)
+[06:40:51] [4/14] [memoria ram] /hardware/memorias
+[06:40:51]     ! status 403 em https://www.terabyteshop.com.br/hardware/memorias
+[06:40:56]     ! status 403 em https://www.terabyteshop.com.br/hardware/memorias
+[06:41:06]     ! status 403 em https://www.terabyteshop.com.br/hardware/memorias
+[06:41:06]     0 produto(s) novo(s)
+[06:41:08] [5/14] [armazenamento] /hardware/hard-disk
+[06:41:08]     ! status 403 em https://www.terabyteshop.com.br/hardware/hard-disk
+[06:41:13]     ! status 403 em https://www.terabyteshop.com.br/hardware/hard-disk
+[06:41:23]     ! status 403 em https://www.terabyteshop.com.br/hardware/hard-disk
+[06:41:23]     0 produto(s) novo(s)
+[06:41:26] [6/14] [fonte] /fontes
+[06:41:27]     40 produto(s) novo(s)
+[06:41:29] [7/14] [gabinete] /gabinetes
+[06:41:29]     ! status 403 em https://www.terabyteshop.com.br/gabinetes
+[06:41:35]     24 produto(s) novo(s)
+[06:41:37] [8/14] [cooler] /refrigeracao
+[06:41:37]     ! status 403 em https://www.terabyteshop.com.br/refrigeracao
+[06:41:43]     40 produto(s) novo(s)
+[06:41:46] [9/14] [monitor] /monitores
+[06:41:46]     ! status 403 em https://www.terabyteshop.com.br/monitores
+[06:41:51]     40 produto(s) novo(s)
+[06:41:54] [10/14] [teclado] /perifericos/teclado
+[06:41:55]     40 produto(s) novo(s)
+[06:41:57] [11/14] [mouse] /perifericos/mouse
+[06:41:57]     ! status 403 em https://www.terabyteshop.com.br/perifericos/mouse
+[06:42:02]     ! status 403 em https://www.terabyteshop.com.br/perifericos/mouse
+[06:42:12]     ! status 403 em https://www.terabyteshop.com.br/perifericos/mouse
+[06:42:12]     0 produto(s) novo(s)
+[06:42:15] [12/14] [cadeiras gamer] /cadeira
+[06:42:15]     ! status 403 em https://www.terabyteshop.com.br/cadeira
+[06:42:20]     ! status 403 em https://www.terabyteshop.com.br/cadeira
+[06:42:30]     ! status 403 em https://www.terabyteshop.com.br/cadeira
+[06:42:30]     0 produto(s) novo(s)
+[06:42:32] [13/14] [computadores] /notebooks
+[06:42:32]     ! status 403 em https://www.terabyteshop.com.br/notebooks
+[06:42:37]     ! status 403 em https://www.terabyteshop.com.br/notebooks
+[06:42:48]     0 produto(s) novo(s)
+[06:42:51] [14/14] [computadores] /pc-gamer
+[06:42:51]     ! status 403 em https://www.terabyteshop.com.br/pc-gamer
+[06:42:56]     ! status 403 em https://www.terabyteshop.com.br/pc-gamer
+[06:43:06]     18 produto(s) novo(s)
+[06:43:08] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (11735 linha(s))
+[06:43:17] Google Sheets: aba 'historico' reescrita (11735 linha(s)).
+[06:43:17] ------------------------------------------------------------
+[06:43:17] Gravados: 202 produto(s) da Terabyte hoje.
+[06:43:18] Pichau: 17 busca(s), ate 1 pagina(s) cada. Ja coletados hoje: 0. HEADFUL (janela abre).
+[06:43:26] warm-up: Pichau - Os Melhores Preços do Brasil
+[06:43:26] == 'placa de video' (cat: placa de video, ate 40) ==
+[06:43:28]    pag 1: +36 (total da busca: 36)
+[06:43:44] == 'processador' (cat: processador, ate 30) ==
+[06:43:48]    pag 1: +30 (total da busca: 30)
+[06:44:03] == 'placa mae' (cat: placa mae, ate 30) ==
+[06:44:04]    pag 1: +30 (total da busca: 30)
+[06:44:15] == 'memoria ram' (cat: memoria ram, ate 30) ==
+[06:44:18]    pag 1: +30 (total da busca: 30)
+[06:44:33] == 'ssd nvme' (cat: armazenamento, ate 30) ==
+[06:44:37]    pag 1: +30 (total da busca: 30)
+[06:44:47] == 'hd externo' (cat: armazenamento, ate 15) ==
+[06:44:51]    pag 1: +15 (total da busca: 15)
+[06:45:08] == 'fonte atx' (cat: fonte, ate 25) ==
+[06:45:11]    pag 1: +25 (total da busca: 25)
+[06:45:28] == 'gabinete gamer' (cat: gabinete, ate 25) ==
+[06:45:32]    pag 1: +25 (total da busca: 25)
+[06:45:50] == 'water cooler' (cat: cooler, ate 20) ==
+[06:45:54]    pag 1: +20 (total da busca: 20)
+[06:46:09] == 'monitor' (cat: monitor, ate 40) ==
+[06:46:12]    pag 1: +36 (total da busca: 36)
+[06:46:28] == 'teclado' (cat: teclado, ate 30) ==
+[06:46:29]    pag 1: +30 (total da busca: 30)
+[06:46:42] == 'mouse' (cat: mouse, ate 30) ==
+[06:46:45]    pag 1: +30 (total da busca: 30)
+[06:46:59] == 'mousepad' (cat: mousepad, ate 20) ==
+[06:47:02]    pag 1: +20 (total da busca: 20)
+[06:47:13] == 'headset gamer' (cat: fones e headset, ate 25) ==
+[06:47:17]    pag 1: +25 (total da busca: 25)
+[06:47:33] == 'fone de ouvido' (cat: fones e headset, ate 25) ==
+[06:47:37]    pag 1: +25 (total da busca: 25)
+[06:47:48] == 'cadeira gamer' (cat: cadeiras gamer, ate 30) ==
+[06:47:52]    pag 1: +30 (total da busca: 30)
+[06:48:04] == 'computador' (cat: computadores, ate 40) ==
+[06:48:11]    pag 1: +35 (total da busca: 35)
+[06:48:25] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (12207 linha(s))
+[06:48:34] Google Sheets: aba 'historico' reescrita (12207 linha(s)).
+[06:48:34] ------------------------------------------------------------
+[06:48:34] OK: 472 produto(s) | bloqueios: 0
+[06:48:35] Amazon: 18 busca(s), ate 1 pagina(s) cada. Ja coletados hoje: 0. headless.
+[06:48:42] warm-up: 
+[06:48:42] == 'placa de video' (cat: placa de video, ate 40) ==
+[06:48:43]    pag 1: +22 (total da busca: 22)
+[06:48:53] == 'processador' (cat: processador, ate 30) ==
+[06:48:55]    pag 1: +30 (total da busca: 30)
+[06:49:04] == 'placa mae' (cat: placa mae, ate 30) ==
+[06:49:05]    pag 1: +30 (total da busca: 30)
+[06:49:10] == 'memoria ram' (cat: memoria ram, ate 30) ==
+[06:49:12]    pag 1: +30 (total da busca: 30)
+[06:49:19] == 'ssd nvme' (cat: armazenamento, ate 30) ==
+[06:49:20]    pag 1: +30 (total da busca: 30)
+[06:49:26] == 'hd externo' (cat: armazenamento, ate 15) ==
+[06:49:27]    pag 1: +15 (total da busca: 15)
+[06:49:36] == 'fonte de alimentacao' (cat: fonte, ate 25) ==
+[06:49:37]    pag 1: +25 (total da busca: 25)
+[06:49:44] == 'gabinete gamer' (cat: gabinete, ate 25) ==
+[06:49:45]    pag 1: +25 (total da busca: 25)
+[06:49:54] == 'water cooler' (cat: cooler, ate 20) ==
+[06:49:55]    pag 1: +20 (total da busca: 20)
+[06:50:05] == 'monitor' (cat: monitor, ate 40) ==
+[06:50:07]    pag 1: +31 (total da busca: 31)
+[06:50:14] == 'teclado' (cat: teclado, ate 30) ==
+[06:50:15]    pag 1: +30 (total da busca: 30)
+[06:50:22] == 'mouse' (cat: mouse, ate 30) ==
+[06:50:23]    pag 1: +30 (total da busca: 30)
+[06:50:31] == 'mousepad' (cat: mousepad, ate 20) ==
+[06:50:32]    pag 1: +20 (total da busca: 20)
+[06:50:38] == 'headset gamer' (cat: fones e headset, ate 25) ==
+[06:50:39]    pag 1: +25 (total da busca: 25)
+[06:50:46] == 'fone de ouvido' (cat: fones e headset, ate 25) ==
+[06:50:47]    pag 1: +25 (total da busca: 25)
+[06:50:55] == 'cadeira gamer' (cat: cadeiras gamer, ate 30) ==
+[06:50:56]    pag 1: +30 (total da busca: 30)
+[06:51:05] == 'celular e smartphone' (cat: celular e smartphone, ate 40) ==
+[06:51:06]    pag 1: +31 (total da busca: 31)
+[06:51:15] == 'computadores' (cat: computadores, ate 40) ==
+[06:51:17]    pag 1: +33 (total da busca: 33)
+[06:51:28] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (12689 linha(s))
+[06:51:36] Google Sheets: aba 'historico' reescrita (12689 linha(s)).
+[06:51:36] ------------------------------------------------------------
+[06:51:36] OK: 482 produto(s) | paginas bloqueadas: 0
+[06:51:36] Mercado Livre: 18 busca(s), ate 1 pagina(s) cada. Ja coletados hoje: 0. headless.
+[06:51:42] warm-up: Mercado Livre Brasil - Frete Grátis no mesmo 
+[06:51:42] == 'placa de video' (cat: placa de video, ate 40) ==
+[06:51:46]    pag 1: +40 (total da busca: 40)
+[06:51:56] == 'processador' (cat: processador, ate 30) ==
+[06:51:58]    pag 1: +30 (total da busca: 30)
+[06:52:05] == 'placa mae' (cat: placa mae, ate 30) ==
+[06:52:08]    pag 1: +30 (total da busca: 30)
+[06:52:17] == 'memoria ram' (cat: memoria ram, ate 30) ==
+[06:52:19]    pag 1: +30 (total da busca: 30)
+[06:52:28] == 'ssd nvme' (cat: armazenamento, ate 30) ==
+[06:52:29]    pag 1: +30 (total da busca: 30)
+[06:52:37] == 'hd externo' (cat: armazenamento, ate 15) ==
+[06:52:39]    pag 1: +15 (total da busca: 15)
+[06:52:47] == 'fonte atx' (cat: fonte, ate 25) ==
+[06:52:49]    pag 1: +25 (total da busca: 25)
+[06:52:57] == 'gabinete gamer' (cat: gabinete, ate 25) ==
+[06:52:59]    pag 1: +25 (total da busca: 25)
+[06:53:06] == 'water cooler' (cat: cooler, ate 20) ==
+[06:53:07]    pag 1: +20 (total da busca: 20)
+[06:53:15] == 'monitor' (cat: monitor, ate 40) ==
+[06:53:17]    pag 1: +40 (total da busca: 40)
+[06:53:22] == 'teclado' (cat: teclado, ate 30) ==
+[06:53:27]    pag 1: +30 (total da busca: 30)
+[06:53:35] == 'mouse' (cat: mouse, ate 30) ==
+[06:53:39]    pag 1: +30 (total da busca: 30)
+[06:53:45] == 'mousepad' (cat: mousepad, ate 20) ==
+[06:53:47]    pag 1: +20 (total da busca: 20)
+[06:53:56] == 'headset gamer' (cat: fones e headset, ate 25) ==
+[06:53:59]    pag 1: +25 (total da busca: 25)
+[06:54:05] == 'fone de ouvido' (cat: fones e headset, ate 25) ==
+[06:54:10]    pag 1: +25 (total da busca: 25)
+[06:54:18] == 'cadeira gamer' (cat: cadeiras gamer, ate 30) ==
+[06:54:20]    pag 1: +30 (total da busca: 30)
+[06:54:26] == 'celular e smartphone' (cat: celular e smartphone, ate 40) ==
+[06:54:29]    pag 1: +40 (total da busca: 40)
+[06:54:36] == 'computador' (cat: computadores, ate 40) ==
+[06:54:41]    pag 1: +40 (total da busca: 40)
+[06:54:53] Planilha gerada: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\historico.xlsx (13214 linha(s))
+[06:55:01] Google Sheets: aba 'historico' reescrita (13214 linha(s)).
+[06:55:01] ------------------------------------------------------------
+[06:55:01] OK: 525 produto(s) | paginas bloqueadas: 0
+[06:55:06] Google Sheets: aba 'resumo' reescrita (2476 linha(s)).
+[06:55:06] ------------------------------------------------------------
+[06:55:06] Resumo: 2476 itens | 53 quedas relevantes | 1871 bateram minimo | queda media -7.8%
+[06:55:06] Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\resumo.csv
+[06:55:08] Google Sheets: aba 'comparativo' reescrita (72 linha(s)).
+[06:55:08] ------------------------------------------------------------
+[06:55:08] Comparativo: 72 produtos casados em 2+ lojas (de 780 com DNA extraido).
+[06:55:08]    fonte              19 casados
+[06:55:08]    placa de video     15 casados
+[06:55:08]    monitor            13 casados
+[06:55:08]    armazenamento      12 casados
+[06:55:08]    memoria ram        9 casados
+[06:55:08]    processador        4 casados
+[06:55:08] Arquivo: C:\Users\Pablo Padilha\OneDrive\Negócio Próprio - Pablo Luz\monitor-promocoes-pichau\dados\comparativo.csv
+Coleta finalizada em 24/07/2026  6:55:08,79 
+ 
